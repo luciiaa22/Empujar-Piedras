@@ -10,6 +10,6 @@ public class Util {
     }
 
     public static int getTotalNiveles() {
-        return 0;
+        return Const.NIVELES.length();
     }
 }

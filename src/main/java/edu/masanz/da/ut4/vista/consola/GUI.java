@@ -5,19 +5,35 @@ import java.util.Scanner;
 public class GUI {
 
     public static void mostrarTitulo() {
+        System.out.println("PROYECTO UT4");
+        System.out.println();
     }
 
+
     public static void mostrarMenu() {
+        System.out.println("Opciones disponibles: ");
+        System.out.println("W. Mover arriba");
+        System.out.println("A. Mover izquierda");
+        System.out.println("S. Mover abajo");
+        System.out.println("D. Mover derecha");
+        System.out.println("0. Salir");
+        System.out.println();
     }
+
 
     public static void mostrarCasilla(String simbolo) {
     }
 
+
     public static void nuevaLinea() {
+        System.out.println();
     }
 
+
     public static void mostrarMensaje(String mensaje) {
+        System.out.println(mensaje);
     }
+
 
     public static String pedirAccion() {
         return null;

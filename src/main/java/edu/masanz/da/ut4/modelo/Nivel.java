@@ -17,11 +17,22 @@ public class Nivel {
         this.numNivel = numNivel;
     }
 
+
     public Personaje buscarPersonaje() {
-        return null;
+        for (int i = 0; i < getFilas(); i++) {
+            for (int j = 0; j < getColumnas(); j++) {
+                if (Const.JUGADOR.equals(obtenerCasilla(i,j))) {
+                    return new Personaje(i,j);
+                }
+            }
+        }
+    return null;
     }
 
+
     public String obtenerCasilla(int fila, int columna) {
+
+
         return null;
     }
 
