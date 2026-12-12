@@ -1,12 +1,13 @@
 package edu.masanz.da.ut4.vista.consola;
 
+import javafx.scene.paint.Color;
+
 import java.util.Scanner;
 
 public class GUI {
 
     public static void mostrarTitulo() {
         System.out.println("PROYECTO UT4");
-        System.out.println();
     }
 
 
@@ -22,6 +23,21 @@ public class GUI {
 
 
     public static void mostrarCasilla(String simbolo) {
+        switch (simbolo.toUpperCase()) {
+            case "J":
+                Color.web("#076e9b");
+                break;
+            case "P":
+                Color.web("#56636e");
+                break;
+            case "D":
+                Color.web("#cf4164");
+                break;
+            case "*":
+                Color.web("#238569");
+                break;
+        }
+        System.out.println("[" + simbolo + "]");
     }
 
 
@@ -36,6 +52,10 @@ public class GUI {
 
 
     public static String pedirAccion() {
-        return null;
+        System.out.println("Introduce una acción: ");
+        if (pedirAccion().isEmpty()) {
+            return "0";
+        }
+        return pedirAccion().toUpperCase();
     }
 }
